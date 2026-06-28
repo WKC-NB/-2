@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="新能源汽车工程,新能源汽车专业,车辆工程,三电技术,智能汽车">
+    <title>新能源汽车工程专业 | 新工科特色热门专业</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "思源黑体", "微软雅黑", sans-serif;
+        }
+        :root {
+            --tech-green: #00b37e;
+            --deep-dark: #1a232f;
+            --light-bg: #f0f7f5;
+            --text-gray: #555;
+            --white: #ffffff;
+            --shadow: 0 4px 15px rgba(0, 179, 126, 0.12);
+        }
+        a {
+            text-decoration: none;
+        }
+        ul {
+            list-style: none;
+        }
+        /* 顶部导航 */
+        header {
+            background-color: var(--deep-dark);
+            position: sticky;
+            top: 0;
+            z-index: 999;
+        }
+        .nav-container {
+            max-width: 1240px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 24px;
+        }
+        .nav-logo {
+            color: var(--white);
+            font-size: 26px;
+            font-weight: 700;
+            padding: 16px 0;
+        }
+        .nav-logo span {
+            color: var(--tech-green);
+        }
+        .nav-menu {
+            display: flex;
+        }
+        .nav-menu li a {
+            color: #ccc;
+            font-size: 16px;
+            padding: 20px 18px;
+            display: block;
+            transition: 0.3s;
+        }
+        .nav-menu li a:hover {
+            color: var(--tech-green);
+        }
+        .nav-menu li a.active {
+            color: var(--tech-green);
+            border-bottom: 3px solid var(--tech-green);
+        }
+        .mobile-menu-icon {
+            color: #fff;
+            font-size: 30px;
+            display: none;
+            cursor: pointer;
+        }
+        /* 首页轮播大图 */
+        .hero-banner {
+            width: 100%;
+            height: 450px;
+            background: linear-gradient(rgba(26,35,47,0.75), rgba(26,35,47,0.75)), url("https://img2.baidu.com/it/u=2987654123,1245789632&fm=253&fmt=auto") center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--white);
+        }
+        .banner-content h1 {
+            font-size: 52px;
+            margin-bottom: 18px;
+        }
+        .banner-content p {
+            font-size: 20px;
+            opacity: 0.9;
+            margin-bottom: 35px;
+            max-width: 700px;
+        }
+        .banner-btn {
+            background-color: var(--tech-green);
+            color: #fff;
+            padding: 15px 42px;
+            border-radius: 50px;
+            font-size: 17px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        .banner-btn:hover {
+            background: #00996b;
+            box-shadow: 0 0 20px rgba(0,179,126,0.4);
+        }
+        /* 通用区块样式 */
+        .wrap {
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 70px 24px;
+        }
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        .section-title h2 {
+            font-size: 34px;
+            color: var(--deep-dark);
+            margin-bottom: 12px;
+        }
+        .section-title .line {
+            width: 90px;
+            height: 4px;
+            background: var(--tech-green);
+            margin: 0 auto 15px;
+        }
+        .section-title p {
+            color: var(--text-gray);
+            font-size: 16px;
+        }
+        /* 专业介绍区域 */
+        .intro-area {
+            display: flex;
+            gap: 50px;
+            align-items: center;
+        }
+        .intro-pic {
+            width: 48%;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+        .intro-pic img {
+            width: 100%;
+            display: block;
+        }
+        .intro-text {
+            width: 52%;
+        }
+        .intro-text h3 {
+            font-size: 24px;
+            color: var(--tech-green);
+            margin-bottom: 22px;
+        }
+        .intro-text p {
+            line-height: 1.9;
+            color: var(--text-gray);
+            font-size: 16px;
+            margin-bottom: 16px;
+        }
+        /* 核心优势板块 */
+        .advantage-area {
+            background-color: var(--light-bg);
+        }
+        .adv-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 28px;
+        }
+        .adv-card {
+            background: #fff;
+            padding: 32px 22px;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        .adv-card:hover {
+            transform: translateY(-10px);
+        }
+        .adv-card h4 {
+            font-size: 19px;
+            color: var(--deep-dark);
+            margin: 16px 0 10px;
+        }
+        .adv-card p {
+            color: var(--text-gray);
+            font-size: 15px;
+            line-height: 1.7;
+        }
+        /* 核心课程板块 */
+        .course-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+        .course-card {
+            border: 1px solid #e2efea;
+            border-radius: 10px;
+            padding: 28px;
+            transition: 0.3s;
+        }
+        .course-card:hover {
+            background: var(--light-bg);
+            border-color: var(--tech-green);
+        }
+        .course-card h4 {
+            color: var(--tech-green);
+            font-size: 20px;
+            margin-bottom: 14px;
+        }
+        .course-card li {
+            color: var(--text-gray);
+            line-height: 1.8;
+            padding-left: 16px;
+            position: relative;
+        }
+        .course-card li::before {
+            content: "●";
+            color: var(--tech-green);
+            position: absolute;
+            left: 0;
+        }
+        /* 实训基地 */
+        .train-area {
+            background-color: var(--light-bg);
+        }
+        .train-list {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+        }
+        .train-item {
+            background: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+        }
+        .train-item h4 {
+            font-size: 21px;
+            color: var(--deep-dark);
+            margin-bottom: 14px;
+        }
+        .train-item p {
+            color: var(--text-gray);
+            line-height: 1.8;
+        }
+        /* 就业方向 */
+        .job-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 26px;
+        }
+        .job-card {
+            padding: 26px;
+            border-left: 5px solid var(--tech-green);
+            background: #fff;
+            box-shadow: var(--shadow);
+            border-radius: 0 8px 8px 0;
+        }
+        .job-card h4 {
+            font-size: 20px;
+            margin-bottom: 12px;
+            color: var(--deep-dark);
+        }
+        .job-card ul li {
+            color: var(--text-gray);
+            line-height: 1.75;
+        }
+        /* 咨询报名区域 */
+        .contact-block {
+            background: var(--deep-dark);
+            border-radius: 12px;
+            padding: 55px 30px;
+            text-align: center;
+            color: #fff;
+        }
+        .contact-block h3 {
+            font-size: 30px;
+            margin-bottom: 18px;
+        }
+        .contact-block p {
+            font-size: 17px;
+            opacity: 0.9;
+            margin-bottom: 25px;
+        }
+        .contact-info {
+            font-size: 18px;
+            line-height: 2.2;
+        }
+        /* 页脚 */
+        footer {
+            background: #111820;
+            color: #aaa;
+            text-align: center;
+            padding: 35px 20px;
+        }
+        footer p {
+            line-height: 1.8;
+        }
+        /* 移动端适配 */
+        @media screen and (max-width: 992px) {
+            .intro-area {
+                flex-direction: column;
+            }
+            .intro-pic, .intro-text {
+                width: 100%;
+            }
+            .adv-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .course-grid, .job-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .train-list {
+                grid-template-columns: 1fr;
+            }
+        }
+        @media screen and (max-width: 768px) {
+            .nav-menu {
+                display: none;
+            }
+            .mobile-menu-icon {
+                display: block;
+            }
+            .banner-content h1 {
+                font-size: 34px;
+            }
+            .hero-banner {
+                height: 320px;
+            }
+            .adv-grid, .course-grid, .job-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header>
+        <div class="nav-container">
+            <div class="nav-logo">汽车工程学院 <span>新能源汽车工程</span></div>
+            <ul class="nav-menu">
+                <li><a href="#intro" class="active">专业概况</a></li>
+                <li><a href="#advantage">专业优势</a></li>
+                <li><a href="#course">核心课程</a></li>
+                <li><a href="#training">实训条件</a></li>
+                <li><a href="#job">就业发展</a></li>
+                <li><a href="#contact">招生咨询</a></li>
+            </ul>
+            <div class="mobile-menu-icon">☰</div>
+        </div>
+    </header>
+
+    <!-- 首页横幅 -->
+    <section class="hero-banner">
+        <div class="banner-content">
+            <h1>新能源汽车工程专业</h1>
+            <p>紧扣国家双碳发展战略，深耕三电与智能网联，培养行业紧缺复合型工程师</p>
+            <a href="#contact" class="banner-btn">立即咨询报考</a>
+        </div>
+    </section>
+
+    <!-- 专业概况 -->
+    <section id="intro" class="wrap">
+        <div class="section-title">
+            <h2>专业概况</h2>
+            <div class="line"></div>
+            <p>新工科重点建设专业，面向万亿级新能源汽车全产业链</p>
+        </div>
+        <div class="intro-area">
+            <div class="intro-pic">
+                <img src="https://img0.baidu.com/it/u=1569874321,3698741256&fm=253&fmt=auto" alt="新能源汽车整车实训">
+            </div>
+            <div class="intro-text">
+                <h3>培养目标</h3>
+                <p>本专业立足汽车产业电动化、智能化、网联化转型趋势，融合车辆工程、电力电子、储能技术、自动控制、智能驾驶等多学科知识体系。</p>
+                <p>系统培养能够从事新能源汽车整车设计、三电系统研发、整车装配制造、高压故障诊断、智能网联调试、充电储能设备运维的高素质应用型工程技术人才。</p>
+                <p>学生在校期间完成高压安全规范、整车拆解、电池PACK装配、电机控制标定、自动驾驶模拟等全套实操训练，毕业即可适配车企、零部件、储能、智能驾驶企业岗位需求。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 专业核心优势 -->
+    <section id="advantage" class="advantage-area wrap">
+        <div class="section-title">
+            <h2>专业四大核心优势</h2>
+            <div class="line"></div>
+            <p>政策扶持、缺口巨大、实训完善、校企直通就业</p>
+        </div>
+        <div class="adv-grid">
+            <div class="adv-card">
+                <h4>国家战略扶持</h4>
+                <p>双碳政策强力推动，新能源汽车产业长期高速发展，行业人才持续紧缺</p>
+            </div>
+            <div class="adv-card">
+                <h4>全链条实训设备</h4>
+                <p>三电实训室、智能网联实验室、整车维修车间全覆盖，1:1企业真实设备</p>
+            </div>
+            <div class="adv-card">
+                <h4>校企定向培养</h4>
+                <p>与头部车企、电池企业共建实习基地，大三定岗实习，校招绿色通道</p>
+            </div>
+            <div class="adv-card">
+                <h4>广阔发展路径</h4>
+                <p>就业覆盖整车、电池、电控、储能、自动驾驶，同时支持跨专业考研深造</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 核心课程 -->
+    <section id="course" class="wrap">
+        <div class="section-title">
+            <h2>核心课程体系</h2>
+            <div class="line"></div>
+            <p>分层教学：基础理论→三电核心→智能网联→实操实训</p>
+        </div>
+        <div class="course-grid">
+            <div class="course-card">
+                <h4>基础工程模块</h4>
+                <li>工程制图与CAD</li>
+                <li>汽车机械基础</li>
+                <li>电工电子技术</li>
+                <li>汽车构造</li>
+            </div>
+            <div class="course-card">
+                <h4>三电核心模块</h4>
+                <li>动力电池与BMS管理系统</li>
+                <li>驱动电机与电机控制器</li>
+                <li>整车控制器VCU技术</li>
+                <li>新能源高压安全技术</li>
+            </div>
+            <div class="course-card">
+                <h4>混动与整车技术</h4>
+                <li>混合动力汽车原理</li>
+                <li>汽车CAN/LIN总线技术</li>
+                <li>新能源整车匹配设计</li>
+                <li>整车故障诊断技术</li>
+            </div>
+            <div class="course-card">
+                <h4>智能网联模块</h4>
+                <li>自动驾驶感知技术</li>
+                <li>车载雷达与视觉系统</li>
+                <li>车联网与车载通信</li>
+                <li>辅助驾驶系统标定</li>
+            </div>
+            <div class="course-card">
+                <h4>储能与充电技术</h4>
+                <li>充电桩设计与运维</li>
+                <li>储能电站系统原理</li>
+                <li>电力变换技术</li>
+                <li>新能源电力安全规范</li>
+            </div>
+            <div class="course-card">
+                <h4>实训实践课程</h4>
+                <li>三电系统拆装实训</li>
+                <li>纯电整车维修实训</li>
+                <li>智能车调试实训</li>
+                <li>企业顶岗实习</li>
+            </div>
+        </div>
+    </section>
+
+    <!-- 实训基地 -->
+    <section id="training" class="train-area wrap">
+        <div class="section-title">
+            <h2>校内实训教学条件</h2>
+            <div class="line"></div>
+            <p>标准化专业实验室，满足全流程实操教学</p>
+        </div>
+        <div class="train-list">
+            <div class="train-item">
+                <h4>三电一体化高压实训室</h4>
+                <p>配备完整动力电池包、电机总成、VCU/BMS实训台，全套绝缘防护工具，开展高压检测、电池均衡、控制器标定实训，严格执行高压安全操作考核。</p>
+            </div>
+            <div class="train-item">
+                <h4>新能源整车维修车间</h4>
+                <p>配备多款主流纯电动、增程式实训整车，配套汽车诊断仪、四轮定位、专用举升设备，完整模拟车企售后维修、下线检测全流程实操训练。</p>
+            </div>
+            <div class="train-item">
+                <h4>智能网联汽车实验室</h4>
+                <p>搭载自动驾驶开发小车、毫米波雷达、高清车载摄像头、车载总线分析仪，完成环境感知、路径规划、ADAS辅助驾驶标定等项目实训。</p>
+            </div>
+            <div class="train-item">
+                <h4>校企联合校外实训基地</h4>
+                <p>合作企业包含比亚迪、吉利、长城、宁德时代、充电桩设备厂商等，大三全年企业定岗实习，企业工程师现场带教，优秀实习生直接留用。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 就业发展 -->
+    <section id="job" class="wrap">
+        <div class="section-title">
+            <h2>就业方向与岗位</h2>
+            <div class="line"></div>
+            <p>覆盖新能源汽车上下游全产业链，岗位选择丰富</p>
+        </div>
+        <div class="job-grid">
+            <div class="job-card">
+                <h4>整车制造企业</h4>
+                <ul>
+                    <li>整车工艺工程师</li>
+                    <li>整车质量检测工程师</li>
+                    <li>下线调试技术员</li>
+                    <li>生产车间技术管理</li>
+                </ul>
+            </div>
+            <div class="job-card">
+                <h4>三电零部件企业</h4>
+                <ul>
+                    <li>电池PACK工艺工程师</li>
+                    <li>BMS硬件/测试工程师</li>
+                    <li>驱动电机测试技术员</li>
+                    <li>电池安全检测专员</li>
+                </ul>
+            </div>
+            <div class="job-card">
+                <h4>汽车售后技术服务</h4>
+                <ul>
+                    <li>新能源汽车诊断技师</li>
+                    <li>厂家售后技术支持</li>
+                    <li>车辆第三方检测工程师</li>
+                    <li>车企技术培训讲师</li>
+                </ul>
+            </div>
+            <div class="job-card">
+                <h4>充电与储能行业</h4>
+                <ul>
+                    <li>充电桩研发运维工程师</li>
+                    <li>储能电站调试技术员</li>
+                    <li>充电场站项目规划</li>
+                    <li>新能源电力运维</li>
+                </ul>
+            </div>
+            <div class="job-card">
+                <h4>智能自动驾驶企业</h4>
+                <ul>
+                    <li>自动驾驶测试工程师</li>
+                    <li>车载电子标定助理</li>
+                    <li>车路协同设备调试</li>
+                    <li>车载网络开发助理</li>
+                </ul>
+            </div>
+            <div class="job-card">
+                <h4>升学与体制内岗位</h4>
+                <ul>
+                    <li>考研：能源动力/车辆工程</li>
+                    <li>交通管理、机动车检测岗</li>
+                    <li>中职/高职新能源专业教师</li>
+                    <li>新能源产业园区技术专员</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 招生咨询 -->
+    <section id="contact" class="wrap">
+        <div class="contact-block">
+            <h3>招生咨询通道</h3>
+            <p>欢迎全国各地考生咨询报考新能源汽车工程专业，专业老师一对一答疑解惑</p>
+            <div class="contact-info">
+                <p>咨询热线：0XXX - XXXXXXXX</p>
+                <p>招生微信：ZXX2026auto</p>
+                <p>学院地址：XX省XX市XX大学汽车工程学院</p>
+                <p>咨询时间：工作日 8:30 - 17:30</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 底部版权 -->
+    <footer>
+        <p>© 2026 XX大学汽车工程学院 新能源汽车工程专业 版权所有</p>
+        <p>本网站仅用于专业招生宣传 | 禁止商用转载</p>
+    </footer>
+
+    <!-- 平滑滚动JS -->
+    <script>
+        const links = document.querySelectorAll('.nav-menu a');
+        links.forEach(item => {
+            item.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetDom = document.querySelector(targetId);
+                if (targetDom) {
+                    window.scrollTo({
+                        top: targetDom.offsetTop - 65,
+                        behavior: "smooth"
+                    })
+                }
+            })
+        })
+    </script>
+</body>
+</html>
